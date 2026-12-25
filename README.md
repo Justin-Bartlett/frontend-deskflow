@@ -2,7 +2,13 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-Run npm install to install any dependencies
+Run
+
+```bash
+npm install
+```
+
+to install any dependencies
 
 First, run the development server:
 
